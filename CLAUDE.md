@@ -1,12 +1,20 @@
-## gstack (recommended)
+## gstack (recommended for Codex)
 
 This project uses [gstack](https://github.com/garrytan/gstack) for AI-assisted workflows.
 Install it for the best experience:
 
 ```bash
-git clone --depth 1 https://github.com/garrytan/gstack.git ~/.claude/skills/gstack
-cd ~/.claude/skills/gstack && ./setup --team
+git clone --depth 1 https://github.com/garrytan/gstack.git ~/.codex/skills/gstack
+cd ~/.codex/skills/gstack && ./setup --host codex --team
 ```
 
-Skills like /qa, /ship, /review, /investigate, and /browse become available after install.
-Use /browse for all web browsing. Use ~/.claude/skills/gstack/... for gstack file paths.
+Skills like office-hours, qa, ship, review, investigate, and browse become available after install.
+In Codex, invoke them by naming the skill in your request, for example:
+
+- `office-hours`: "run office-hours for this idea"
+- `review`: "run review"
+- `qa`: "run qa for http://localhost:3000"
+- `investigate`: "run investigate for this bug"
+- `browse`: "use browse to open http://localhost:3000"
+
+Use browse for all web browsing. Use ~/.codex/skills/gstack/... for gstack file paths.
