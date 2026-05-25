@@ -1,0 +1,26 @@
+{
+  "skill": "design-html",
+  "screen": "homestay-najwa-landing-page",
+  "mode": "plan-driven",
+  "output": "index.html",
+  "created": "2026-05-25",
+  "source_documents": [
+    "DESIGN.md",
+    "office-hours-homestay-najwa-landing-page.md"
+  ],
+  "implementation": {
+    "format": "vanilla-html",
+    "framework": "none",
+    "pretext": "cdn-module",
+    "primary_cta": "https://wa.me/6281326304854?text=Halo%20Homestay%20Najwa%2C%20saya%20mau%20cek%20ketersediaan%20homestay%20untuk%20tanggal%20%5Btanggal%5D%2C%20jumlah%20tamu%20%5Bjumlah%5D%2C%20keluarga%2Fpendaki."
+  },
+  "design_tokens": {
+    "primary": "#245246",
+    "secondary": "#3F7D5A",
+    "background": "#F4F7F2",
+    "accent": "#E6A93C",
+    "warning": "#B96345",
+    "display_font": "Fraunces",
+    "body_font": "Inter"
+  }
+}
