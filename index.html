@@ -78,6 +78,7 @@
 
     html {
       scroll-behavior: smooth;
+      font-family: var(--font-body);
     }
 
     body {
@@ -137,6 +138,8 @@
 
     .brand {
       display: grid;
+      min-height: 44px;
+      align-content: center;
       gap: 2px;
     }
 
@@ -159,6 +162,12 @@
       color: var(--stone);
       font-size: 14px;
       font-weight: 700;
+    }
+
+    .navlinks a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
     }
 
     .navlinks a:hover {
