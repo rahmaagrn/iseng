@@ -63,6 +63,64 @@ Avoid:
 - Decorative cards nested inside other cards
 - Generic icon-heavy feature grids without real proof
 
+## Design Consultation Direction
+
+Current primary direction: keep **Mountain Trust, Warm Local**, but make it more documentary and proof-led.
+
+Reason:
+
+- The page is not selling a fantasy resort. It is removing practical doubt before a WhatsApp inquiry.
+- The strongest design move is not more decoration. It is showing real place evidence clearly: exterior, room, bathroom, parking/access, and basecamp context.
+- The audience needs fast confidence on mobile. Every visual choice should help someone decide whether to chat, not admire the page.
+
+Safe choices, because visitors expect them:
+
+- Clear WhatsApp CTA in the header, hero, and final section.
+- Price, room count, facilities, parking, and location visible before long FAQ content.
+- Natural green palette tied to mountain context.
+- One-page landing structure with anchor navigation.
+
+Risks worth taking:
+
+- Use real documentary photos as the strongest visual layer, even if they are not perfectly polished. The gain is trust. The cost is less "premium" visual control.
+- Keep the copy plain and factual instead of tourism-brochure language. The gain is credibility. The cost is less emotional flourish.
+- Make the parking constraint visibly prominent. The gain is fewer disappointed guests and cleaner WhatsApp chats. The cost is exposing friction early.
+
+### Fresh Alternative Direction
+
+Name: Basecamp Ledger
+
+This is the fresh direction if the current page needs a sharper, more distinctive face.
+
+Mood:
+
+- Practical
+- Field-note-like
+- Traveler logbook
+- Local and grounded
+- Slightly editorial, not rustic
+
+Concept:
+
+Treat the page like a clear mountain stay field guide. The design uses numbered facts, map-like dividers, route notes, and real photos with short captions. It should feel like the host is giving direct, useful information before the guest asks.
+
+What changes from Mountain Trust:
+
+- More structured fact blocks: "01 Lokasi", "02 Kamar", "03 Harga", "04 Parkir".
+- More map/route visual language: thin lines, coordinates, distance/context callouts.
+- Slightly more compact spacing on desktop so facts feel dense and useful.
+- Captions under every real photo explaining what the guest is seeing.
+- Typography can stay Fraunces + Inter, or move to Fraunces + Source Sans 3 for a warmer editorial body voice.
+
+What should not change:
+
+- WhatsApp remains the single conversion action.
+- Real photos remain mandatory.
+- Parking remains visible.
+- No generic icon-heavy feature grid.
+
+Use this alternative only if the page starts to feel too generic after real photos are added.
+
 ## Color System
 
 Use a balanced natural palette. Green is the anchor, but the page should not become one-note green.
@@ -304,6 +362,32 @@ Hero image should immediately signal place. The first viewport must show either:
 - Homestay exterior with mountain/village context, or
 - A strong local mountain view with the homestay/basecamp context made explicit in text
 
+### Photo Proof Rules
+
+The gallery is a trust section, not a decoration section.
+
+Each photo should answer one practical question:
+
+- Exterior: "Is this place real and easy to recognize?"
+- Bedroom: "Can my family or group sleep here comfortably?"
+- Bathroom/hot water: "Is the facility clean enough?"
+- Surrounding village/view: "What kind of area am I staying in?"
+- Parking/access/basecamp context: "How do I arrive and how close is it to my plan?"
+
+Every photo must have a short caption. Captions should state facts, not mood.
+
+Good captions:
+
+- "Tampak depan homestay dari akses utama."
+- "Kamar tamu untuk 2 orang, bisa tambah extra bed."
+- "Area parkir umum terdekat, bisa dibantu antar-jemput."
+
+Avoid captions like:
+
+- "Nikmati suasana yang tak terlupakan."
+- "Pemandangan indah yang memanjakan mata."
+- "Tempat sempurna untuk semua momen."
+
 ## Copy Voice
 
 Voice:
@@ -337,6 +421,8 @@ Use minimal motion:
 - Image reveal on scroll only if it does not hurt performance
 
 No parallax. No autoplay carousel as the main proof.
+
+If using the Basecamp Ledger alternative, motion can include a subtle section reveal or route-line draw, but only if it stays under 400ms and does not delay reading.
 
 ## Accessibility
 
@@ -385,6 +471,7 @@ Measure manually at first:
 ## Design Checklist Before Shipping
 
 - Real photos are visible before the FAQ.
+- Every gallery photo has a factual caption.
 - Price is shown before the final CTA.
 - Parking limitation is explained clearly.
 - WhatsApp CTA works on mobile.
@@ -399,3 +486,4 @@ Measure manually at first:
 | Date | Change | Notes |
 |------|--------|-------|
 | 2026-05-25 | Initial design system created | Based on office-hours and design-consultation for Homestay Najwa Nepal Van Java |
+| 2026-05-25 | Design consultation update | Kept Mountain Trust as the primary direction, added Basecamp Ledger as a fresh alternative, and tightened photo proof rules |
