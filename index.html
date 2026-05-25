@@ -104,6 +104,10 @@
       display: block;
     }
 
+    figure {
+      margin: 0;
+    }
+
     button,
     a {
       -webkit-tap-highlight-color: transparent;
@@ -363,6 +367,30 @@
       margin-bottom: 34px;
     }
 
+    .section-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin: 0 0 12px;
+      color: var(--pine);
+      font-size: 13px;
+      font-weight: 800;
+      text-transform: uppercase;
+    }
+
+    .section-kicker::before {
+      content: attr(data-step);
+      display: inline-grid;
+      place-items: center;
+      width: 34px;
+      height: 28px;
+      border: 1px solid rgba(36,82,70,0.28);
+      border-radius: 6px;
+      color: var(--pine);
+      background: rgba(255,255,255,0.66);
+      font-variant-numeric: tabular-nums;
+    }
+
     .section-head h2 {
       margin: 0;
       font-family: var(--font-display);
@@ -418,20 +446,30 @@
       position: relative;
       overflow: hidden;
       border-radius: var(--radius);
+      border: 1px solid rgba(36,82,70,0.18);
+      background: var(--cloud);
+      color: var(--charcoal);
+      display: grid;
+      min-height: 100%;
+    }
+
+    .photo-frame {
+      position: relative;
+      overflow: hidden;
+      min-height: 220px;
       background:
         linear-gradient(150deg, rgba(36,82,70,0.88), rgba(63,125,90,0.52)),
         repeating-linear-gradient(135deg, rgba(255,255,255,0.1) 0 1px, transparent 1px 24px);
       color: var(--cloud);
       display: flex;
       align-items: end;
-      min-height: 220px;
     }
 
     .photo-slot:first-child {
       grid-row: span 2;
     }
 
-    .photo-slot::before {
+    .photo-frame::before {
       content: "";
       position: absolute;
       inset: 16px;
@@ -439,12 +477,30 @@
       border-radius: 6px;
     }
 
-    .photo-slot span {
+    .photo-frame span {
       position: relative;
       z-index: 1;
       padding: 20px;
       font-weight: 800;
       text-shadow: 0 1px 18px rgba(0,0,0,0.25);
+    }
+
+    .photo-slot figcaption {
+      display: grid;
+      gap: 6px;
+      padding: 14px 16px 16px;
+      border-top: 1px solid var(--line);
+    }
+
+    .photo-slot figcaption strong {
+      color: var(--pine);
+      line-height: 1.2;
+    }
+
+    .photo-slot figcaption span {
+      color: var(--stone);
+      line-height: 1.45;
+      font-size: 14px;
     }
 
     .photo-note {
@@ -510,6 +566,44 @@
       border-radius: 999px;
       background: var(--valley);
       flex: 0 0 auto;
+    }
+
+    .ledger-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 22px;
+    }
+
+    .ledger-card {
+      background: var(--cloud);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 18px;
+    }
+
+    .ledger-card small {
+      display: block;
+      margin-bottom: 12px;
+      color: var(--stone);
+      font-weight: 800;
+      text-transform: uppercase;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .ledger-card strong {
+      display: block;
+      color: var(--pine);
+      font-family: var(--font-display);
+      font-size: 22px;
+      line-height: 1.1;
+    }
+
+    .ledger-card span {
+      display: block;
+      margin-top: 8px;
+      color: var(--stone);
+      line-height: 1.5;
     }
 
     .cards {
@@ -633,6 +727,54 @@
       align-content: end;
     }
 
+    .route-lines {
+      display: grid;
+      gap: 12px;
+      margin-top: 22px;
+      padding: 0;
+      list-style: none;
+    }
+
+    .route-lines li {
+      display: grid;
+      grid-template-columns: 34px 1fr;
+      gap: 12px;
+      align-items: start;
+      color: var(--stone);
+      line-height: 1.55;
+    }
+
+    .route-lines b {
+      display: inline-grid;
+      place-items: center;
+      width: 34px;
+      height: 28px;
+      border-radius: 6px;
+      background: rgba(36,82,70,0.1);
+      color: var(--pine);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .host-note {
+      margin-top: 18px;
+      padding: 18px;
+      border: 1px solid rgba(36,82,70,0.18);
+      border-radius: var(--radius);
+      background: rgba(255,255,255,0.7);
+    }
+
+    .host-note strong {
+      display: block;
+      color: var(--pine);
+      margin-bottom: 6px;
+    }
+
+    .host-note p {
+      margin: 0;
+      color: var(--stone);
+      line-height: 1.6;
+    }
+
     .map-card strong {
       font-family: var(--font-display);
       font-size: 30px;
@@ -650,6 +792,10 @@
     .address-card p {
       color: var(--stone);
       line-height: 1.7;
+    }
+
+    .address-card .btn {
+      margin-top: 8px;
     }
 
     .faq {
@@ -779,6 +925,10 @@
         grid-template-columns: 1fr;
       }
 
+      .ledger-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
       .quick-card {
         max-width: 520px;
       }
@@ -818,7 +968,8 @@
       .trust-strip,
       .audiences,
       .cards,
-      .checks {
+      .checks,
+      .ledger-grid {
         grid-template-columns: 1fr;
       }
 
@@ -926,26 +1077,54 @@
       <div class="trust-chip"><small>Harga</small><strong>Mulai Rp150.000</strong></div>
     </section>
 
+    <section class="section-tight" aria-label="Ringkasan lapangan">
+      <div class="wrap">
+        <div class="ledger-grid">
+          <div class="ledger-card"><small>01 Lokasi</small><strong>Butuh, Nepal Van Java</strong><span>Dekat Basecamp Pendakian Gunung Sumbing via Butuh.</span></div>
+          <div class="ledger-card"><small>02 Kamar</small><strong>4 kamar</strong><span>Satu kamar ideal untuk 2 orang, extra bed bisa dikonfirmasi.</span></div>
+          <div class="ledger-card"><small>03 Harga</small><strong>Mulai Rp150.000</strong><span>Harga sama untuk hari biasa dan long weekend biasa.</span></div>
+          <div class="ledger-card"><small>04 Parkir</small><strong>Parkir umum</strong><span>Mobil parkir di area umum terdekat, bisa dibantu antar-jemput.</span></div>
+        </div>
+      </div>
+    </section>
+
     <section class="section" aria-labelledby="galeri-title">
       <div class="wrap">
         <div class="section-head">
-          <h2 id="galeri-title" data-pretext>Foto asli harus jadi bukti utama.</h2>
-          <p data-pretext>Ganti panel di bawah dengan foto homestay asli: tampak depan, kamar, kamar mandi, suasana sekitar, dan akses menuju basecamp atau parkiran umum.</p>
+          <p class="section-kicker" data-step="00">Bukti foto</p>
+          <h2 id="galeri-title" data-pretext>Foto asli untuk menilai kondisi tempat.</h2>
+          <p data-pretext>Sebelum chat, calon tamu perlu melihat tampak depan, kamar, kamar mandi, suasana sekitar, dan akses menuju basecamp atau parkiran umum.</p>
         </div>
         <div class="gallery">
-          <figure class="photo-slot"><span>Tampak depan homestay</span></figure>
-          <figure class="photo-slot"><span>Kamar tamu</span></figure>
-          <figure class="photo-slot"><span>Kamar mandi & air panas</span></figure>
-          <figure class="photo-slot"><span>Suasana Nepal Van Java</span></figure>
-          <figure class="photo-slot"><span>Akses basecamp / parkir</span></figure>
+          <figure class="photo-slot">
+            <div class="photo-frame"><span>01 Tampak depan</span></div>
+            <figcaption><strong>Foto eksterior homestay</strong><span>Tampak depan dari akses utama agar tamu mudah mengenali lokasi.</span></figcaption>
+          </figure>
+          <figure class="photo-slot">
+            <div class="photo-frame"><span>02 Kamar tamu</span></div>
+            <figcaption><strong>Kamar untuk 2 orang</strong><span>Kondisi kasur, ruang gerak, dan opsi extra bed terlihat jelas.</span></figcaption>
+          </figure>
+          <figure class="photo-slot">
+            <div class="photo-frame"><span>03 Kamar mandi</span></div>
+            <figcaption><strong>Air panas & kebersihan</strong><span>Kamar mandi diperlihatkan terang supaya fasilitas mudah dinilai.</span></figcaption>
+          </figure>
+          <figure class="photo-slot">
+            <div class="photo-frame"><span>04 Area sekitar</span></div>
+            <figcaption><strong>Suasana Nepal Van Java</strong><span>Lingkungan sekitar homestay ditampilkan tanpa filter berat.</span></figcaption>
+          </figure>
+          <figure class="photo-slot">
+            <div class="photo-frame"><span>05 Akses & parkir</span></div>
+            <figcaption><strong>Rute dari parkir umum</strong><span>Akses dari parkir umum ke homestay dibuat jelas sebelum berangkat.</span></figcaption>
+          </figure>
         </div>
-        <p class="photo-note">Catatan produksi: panel ini sengaja tidak memakai foto stok. Untuk halaman live, gunakan foto asli agar calon tamu bisa menilai kondisi tempat sebelum WhatsApp.</p>
+        <p class="photo-note">Foto tidak harus bergaya hotel. Yang penting terang, jujur, dan membantu calon tamu memahami kondisi tempat sebelum WhatsApp.</p>
       </div>
     </section>
 
     <section class="section-tight" aria-labelledby="target-title">
       <div class="wrap">
         <div class="section-head">
+          <p class="section-kicker" data-step="01">Dua tipe tamu</p>
           <h2 id="target-title" data-pretext>Satu homestay, dua kebutuhan yang jelas.</h2>
           <p data-pretext>Keluarga ingin tempat yang tenang dan jelas fasilitasnya. Pendaki ingin akses yang praktis dekat Basecamp Sumbing via Butuh.</p>
         </div>
@@ -965,6 +1144,7 @@
     <section class="section" id="kamar" aria-labelledby="kamar-title">
       <div class="wrap">
         <div class="section-head">
+          <p class="section-kicker" data-step="02">Kamar & fasilitas</p>
           <h2 id="kamar-title" data-pretext>Kamar, kapasitas, dan fasilitas dibuat jelas sebelum tamu bertanya.</h2>
           <p data-pretext>Informasi inti ditempatkan sebelum FAQ supaya calon tamu tidak perlu menebak-nebak.</p>
         </div>
@@ -996,6 +1176,7 @@
     <section class="section" id="harga" aria-labelledby="harga-title">
       <div class="wrap">
         <div class="section-head">
+          <p class="section-kicker" data-step="03">Harga</p>
           <h2 id="harga-title" data-pretext>Harga transparan, supaya tamu cepat yakin.</h2>
           <p data-pretext>Harga yang jelas mengurangi chat bolak-balik dan membuat WhatsApp lebih fokus ke tanggal, jumlah tamu, dan ketersediaan.</p>
         </div>
@@ -1016,7 +1197,10 @@
 
     <section class="section-tight" id="parkir" aria-labelledby="parkir-title">
       <div class="wrap parking">
-        <h2 id="parkir-title" data-pretext>Parkir mobil dijelaskan terbuka.</h2>
+        <div>
+          <p class="section-kicker" data-step="04">Parkir</p>
+          <h2 id="parkir-title" data-pretext>Parkir mobil dijelaskan terbuka.</h2>
+        </div>
         <p data-pretext>Parkir mobil tidak langsung di homestay. Tamu bisa menggunakan area parkir umum terdekat yang aman dengan tarif flat berbayar. Jika diperlukan, kami bisa bantu antar-jemput dari area parkir ke homestay.</p>
       </div>
     </section>
@@ -1024,6 +1208,7 @@
     <section class="section location" id="lokasi" aria-labelledby="lokasi-title">
       <div class="wrap">
         <div class="section-head">
+          <p class="section-kicker" data-step="05">Lokasi</p>
           <h2 id="lokasi-title" data-pretext>Lokasi di Butuh, Nepal Van Java.</h2>
           <p data-pretext>Dekat Basecamp Pendakian Gunung Sumbing via Butuh. Cocok untuk tamu yang datang untuk wisata pegunungan maupun persiapan pendakian.</p>
         </div>
@@ -1035,8 +1220,17 @@
             <h3>Alamat</h3>
             <p data-pretext>Butuh, Nepal Van Java, RT.008/RW.016, Butuh, Temanggung, Kec. Kaliangkrik, Kabupaten Magelang, Jawa Tengah 56153.</p>
             <p data-pretext>Untuk rute paling aman saat hari libur, hubungi WhatsApp sebelum berangkat.</p>
+            <ul class="route-lines" aria-label="Catatan rute">
+              <li><b>01</b><span>Masuk area Butuh, Nepal Van Java, lalu konfirmasi titik temu melalui WhatsApp.</span></li>
+              <li><b>02</b><span>Jika membawa mobil, gunakan parkir umum terdekat karena parkir tidak langsung di homestay.</span></li>
+              <li><b>03</b><span>Jika diperlukan, minta bantuan antar-jemput dari area parkir ke homestay.</span></li>
+            </ul>
             <a class="btn btn-primary" href="https://wa.me/6281326304854?text=Halo%20Homestay%20Najwa%2C%20saya%20mau%20minta%20arah%20lokasi%20menuju%20homestay.">Minta Arah Lokasi</a>
           </div>
+        </div>
+        <div class="host-note">
+          <strong>Catatan tuan rumah</strong>
+          <p>Untuk tanggal ramai, kirim tanggal menginap, jumlah tamu, dan kebutuhan kamar di awal chat. Jawaban bisa langsung fokus ke ketersediaan, kapasitas, dan rute.</p>
         </div>
       </div>
     </section>
