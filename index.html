@@ -465,6 +465,21 @@
       align-items: end;
     }
 
+    .photo-frame img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .photo-frame.has-image::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, transparent 38%, rgba(32,38,36,0.62));
+    }
+
     .photo-slot:first-child {
       grid-row: span 2;
     }
@@ -479,7 +494,7 @@
 
     .photo-frame span {
       position: relative;
-      z-index: 1;
+      z-index: 2;
       padding: 20px;
       font-weight: 800;
       text-shadow: 0 1px 18px rgba(0,0,0,0.25);
@@ -1097,8 +1112,11 @@
         </div>
         <div class="gallery">
           <figure class="photo-slot">
-            <div class="photo-frame"><span>01 Tampak depan</span></div>
-            <figcaption><strong>Foto eksterior homestay</strong><span>Tampak depan dari akses utama agar tamu mudah mengenali lokasi.</span></figcaption>
+            <div class="photo-frame has-image">
+              <img src="assets/google-maps/homestay-najwa-01.jpg" alt="Area dalam Homestay Najwa dengan tangga dan ruang utama">
+              <span>01 Area dalam</span>
+            </div>
+            <figcaption><strong>Foto dari Google Maps</strong><span>Area dalam homestay yang menunjukkan ruang utama dan akses tangga.</span></figcaption>
           </figure>
           <figure class="photo-slot">
             <div class="photo-frame"><span>02 Kamar tamu</span></div>
